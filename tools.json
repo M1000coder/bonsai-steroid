@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Pot width guide",
+  "unit": "cm",
+  "fields": [
+   {
+    "label": "Tree height (cm)",
+    "default": 45.0
+   },
+   {
+    "label": "Share of height (%)",
+    "default": 65.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Pot soil volume",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Length (cm)",
+    "default": 28.0
+   },
+   {
+    "label": "Width (cm)",
+    "default": 20.0
+   },
+   {
+    "label": "Depth (cm)",
+    "default": 8.0
+   }
+  ],
+  "expr": "a*b*c/1000"
+ },
+ {
+  "name": "Wire length",
+  "unit": "m",
+  "fields": [
+   {
+    "label": "Branches",
+    "default": 14.0
+   },
+   {
+    "label": "Wire per branch (cm)",
+    "default": 45.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Wire thickness guide",
+  "unit": "mm",
+  "fields": [
+   {
+    "label": "Branch thickness (mm)",
+    "default": 9.0
+   },
+   {
+    "label": "Share (%)",
+    "default": 33.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Watering days per week",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Weeks",
+    "default": 4.0
+   },
+   {
+    "label": "Waterings",
+    "default": 24.0
+   }
+  ],
+  "expr": "b/a"
+ },
+ {
+  "name": "Fertiliser dose",
+  "unit": "ml",
+  "fields": [
+   {
+    "label": "Water (L)",
+    "default": 2.0
+   },
+   {
+    "label": "Dose per litre (ml)",
+    "default": 3.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Repotting interval",
+  "unit": "months",
+  "fields": [
+   {
+    "label": "Years between repots",
+    "default": 2.0
+   },
+   {
+    "label": "Months done",
+    "default": 14.0
+   }
+  ],
+  "expr": "a*12-b"
+ },
+ {
+  "name": "Trunk taper",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Base diameter (mm)",
+    "default": 42.0
+   },
+   {
+    "label": "Top diameter (mm)",
+    "default": 14.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Collection bench area",
+  "unit": "m2",
+  "fields": [
+   {
+    "label": "Trees",
+    "default": 16.0
+   },
+   {
+    "label": "Area per tree (m2)",
+    "default": 0.12
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Soil mix total",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Pots",
+    "default": 6.0
+   },
+   {
+    "label": "Litres per pot",
+    "default": 1.8
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Akadama share",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Mix total (L)",
+    "default": 10.8
+   },
+   {
+    "label": "Akadama (%)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Tree age estimate",
+  "unit": "years",
+  "fields": [
+   {
+    "label": "Trunk rings counted",
+    "default": 18.0
+   },
+   {
+    "label": "Years in training",
+    "default": 6.0
+   }
+  ],
+  "expr": "a+b"
+ }
+]
